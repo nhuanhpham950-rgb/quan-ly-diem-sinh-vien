@@ -26,6 +26,7 @@ ds = [nguoi1, nguoi2, nguoi3, nguoi4, nguoi5, nguoi6, nguoi7, nguoi8, nguoi9, ng
 
 # Tạo DataFrame
 df = pd.DataFrame(ds, columns=tieude)
+df.insert(0, "STT", range(1, 11))
 
 # Tính điểm tổng kết
 tongket = []
