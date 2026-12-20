@@ -56,7 +56,8 @@ df["Xep_loai"] = xeploai_ds
 
 # Hiển thị bảng điểm
 st.subheader("1. Bảng điểm sinh viên")
-st.dataframe(df, hide_index=True, use_container_width=True)
+df_hienthi = df.rename(columns={"Tong_ket": "Tổng kết", "Xep_loai": "Xếp loại"})
+st.dataframe(df_hienthi, hide_index=True, use_container_width=True)
 
 # Thống kê kết quả
 st.subheader("2. Thống kê kết quả học tập")
